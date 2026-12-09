@@ -7,7 +7,7 @@ import {
   Target, Layers, KanbanSquare, Clock,
   CreditCard, Building2,
   Receipt, Star, MessageSquare, ThumbsUp,
-  UserCheck, Activity, ScanLine, ShieldCheck
+  UserCheck, Activity, ScanLine, ShieldCheck, Package, Upload, MapPin
 } from "lucide-react";
 
 export interface PricingPlan {
@@ -657,4 +657,57 @@ export const products: Product[] = [
 
   },
 
+  {
+    slug: "inventory-pal",
+    available: true,
+    name: { en: "Inventory Pal", ar: "Inventory Pal" },
+    tagline: { en: "IT asset inventory, organized.", ar: "نظام جرد وإدارة الأصول التقنية" },
+    description: {
+      en: "Every laptop, screen and device — who has it, where it is, and what state it's in. Inventory Pal turns scattered spreadsheets into one clear, organization-wide asset register.",
+      ar: "كل لابتوب وشاشة وجهاز — مع مين، وفين، وإيش حالته. Inventory Pal يحوّل ملفات الإكسل المتفرقة إلى سجل أصول واحد وواضح لكامل المنشأة."
+    },
+    emotionalHook: { en: "Know where every asset is.", ar: "اعرف وين كل أصل من أصولك." },
+    imagineDay: {
+      en: "Imagine opening one screen and seeing every IT asset across every location. A new employee joins — their device is assigned and they confirm receipt themselves. An audit comes — the register is already accurate.",
+      ar: "تخيّل تفتح شاشة وحدة وتشوف كل الأصول التقنية في كل المواقع. موظف جديد ينضم — جهازه يُسلَّم له ويؤكد الاستلام بنفسه. يجي تدقيق — السجل جاهز ودقيق."
+    },
+    icon: Package,
+    color: "from-primary to-accent",
+    problem: {
+      en: "Assets live in outdated spreadsheets. Nobody knows which device is with which employee, devices go missing between branches, and every audit means days of manual counting.",
+      ar: "الأصول موزعة في ملفات إكسل قديمة. ما أحد يعرف أي جهاز مع أي موظف، والأجهزة تضيع بين الفروع، وكل تدقيق يعني أيام من الجرد اليدوي."
+    },
+    solution: {
+      en: "Inventory Pal starts with bulk upload of your existing data, then keeps one live register per organization: assets by location, employee custody with confirmations, role-based access and clear dashboards.",
+      ar: "Inventory Pal يبدأ برفع بياناتك الحالية دفعة وحدة، ثم يحافظ على سجل حي لكل منشأة: الأصول حسب الموقع، عهد الموظفين مع التأكيد، صلاحيات حسب الدور، ولوحات متابعة واضحة."
+    },
+    features: [
+      { title: { en: "Bulk Upload", ar: "الرفع الجماعي" }, description: { en: "Import your existing asset lists in one go and start immediately.", ar: "استورد قوائم أصولك الحالية دفعة وحدة وابدأ فوراً." }, icon: Upload },
+      { title: { en: "Multi-Location", ar: "تعدد المواقع" }, description: { en: "Track assets per branch or site with location-based access.", ar: "تابع الأصول لكل فرع أو موقع مع صلاحيات حسب الموقع." }, icon: MapPin },
+      { title: { en: "Employee Custody", ar: "عهد الموظفين" }, description: { en: "Assign assets to employees, who see their own items and confirm pending approvals.", ar: "سلّم الأصول للموظفين، وكل موظف يشوف عهدته ويؤكد الموافقات المعلّقة." }, icon: UserCheck },
+      { title: { en: "Role-Based Access", ar: "صلاحيات حسب الدور" }, description: { en: "Organization admin, asset manager, viewer and employee — each sees only what they should.", ar: "مدير المنشأة، مدير الأصول، مشاهد، وموظف — كل واحد يشوف اللي يخصه فقط." }, icon: Lock },
+      { title: { en: "Dashboard", ar: "لوحة المتابعة" }, description: { en: "A clear overview of assets by status and location.", ar: "نظرة واضحة على الأصول حسب الحالة والموقع." }, icon: LayoutDashboard },
+      { title: { en: "Data Isolation", ar: "عزل البيانات" }, description: { en: "Each organization's data is fully separated and protected.", ar: "بيانات كل منشأة معزولة ومحمية بالكامل." }, icon: ShieldCheck },
+    ],
+    workflowDesc: { en: "Bulk upload → assets organized by location → assigned to employees → employee confirms → status tracked on the dashboard.", ar: "رفع جماعي → تنظيم الأصول حسب الموقع → التسليم للموظفين → تأكيد الموظف → متابعة الحالة من اللوحة." },
+    rbacDesc: { en: "Organization admins manage everything. Asset managers and viewers are scoped to all or selected locations; viewers are read-only. Employees see only their own assets.", ar: "مدير المنشأة يدير كل شيء. مدير الأصول والمشاهد محددون بكل المواقع أو مواقع مختارة، والمشاهد للقراءة فقط. الموظف يشوف أصوله فقط." },
+    analyticsDesc: { en: "Dashboards summarize assets by status and location so you see the full picture at a glance.", ar: "لوحات تلخّص الأصول حسب الحالة والموقع عشان تشوف الصورة كاملة بنظرة." },
+    securityDesc: { en: "Organization-scoped data isolation and location-based authorization enforced on the server, not just the screen.", ar: "عزل بيانات لكل منشأة وصلاحيات حسب الموقع مطبّقة من الخادم، مو من الواجهة فقط." },
+    primaryCTA: { label: { en: "Request a Demo", ar: "اطلب عرضاً" }, href: "/contact" },
+    trustBadges: [
+      { en: "Multi-Tenant", ar: "متعدد المنشآت" },
+      { en: "Role-Based Access", ar: "صلاحيات حسب الدور" },
+      { en: "Bilingual", ar: "ثنائي اللغة" },
+    ],
+    testimonial: {
+      quote: { en: "We moved from scattered spreadsheets to one register in a day. Now we know exactly which device is with whom.", ar: "انتقلنا من ملفات متفرقة لسجل واحد خلال يوم. الحين نعرف بالضبط أي جهاز مع مين." },
+      author: { en: "One of our clients", ar: "أحد عملائنا" },
+      role: { en: "IT Department — Saudi Arabia", ar: "إدارة تقنية المعلومات — المملكة العربية السعودية" },
+    },
+    faq: [
+      { question: { en: "Can I import my existing asset list?", ar: "هل أقدر أستورد قائمة أصولي الحالية؟" }, answer: { en: "Yes. Inventory Pal starts with bulk upload so you can bring your current data in one step.", ar: "نعم. Inventory Pal يبدأ بالرفع الجماعي عشان تنقل بياناتك الحالية بخطوة وحدة." } },
+      { question: { en: "Can employees see their own assets?", ar: "هل يقدر الموظف يشوف عهدته؟" }, answer: { en: "Yes. Employees see only the assets assigned to them and any pending approvals.", ar: "نعم. الموظف يشوف الأصول المسلّمة له فقط والموافقات المعلّقة." } },
+      { question: { en: "Does it support multiple branches?", ar: "هل يدعم أكثر من فرع؟" }, answer: { en: "Yes. Assets are organized by location, and managers can be limited to selected locations.", ar: "نعم. الأصول منظمة حسب الموقع، ويمكن حصر المدير بمواقع محددة." } },
+    ],
+  },
 ];

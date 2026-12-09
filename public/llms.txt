@@ -20,6 +20,7 @@
 - [Meeadi](/products/meeadi): Professional appointment and booking system for service businesses.
 - [Customers Relation Managments (CRM)](/products/crm): Multi-tenant CRM covering contacts, deals, leads, and pipelines.
 - [Visitor Path](/products/visitor-path): Visitor management system — invitations, QR check-in, approvals, watchlist screening, live occupancy, and audit reporting.
+- [Inventory Pal](/products/inventory-pal): IT asset inventory — bulk upload, multi-location tracking, employee custody, and role-based access.
 
 ## Blog highlights
 
